@@ -4,20 +4,35 @@ Tienda comunitaria de aplicaciones e instaladores personalizados para **umbrelOS
 
 ## Aplicaciones disponibles
 
-- **WEBDEV**: Apache, PHP 8.3, MariaDB y phpMyAdmin.
-- **XAMPP**: entorno local compatible con el flujo de trabajo XAMPP, con Apache, PHP 8.3, MariaDB y phpMyAdmin.
+- **XAMPP**: entorno local de desarrollo web con Apache, PHP 8.3, MariaDB y phpMyAdmin.
+- **WEBDEV**: servidor web con Apache, PHP 8.3, MariaDB y phpMyAdmin.
 - **FileBrowser Quantum**: gestor web de archivos con acceso al almacenamiento de Umbrel.
 
-## Criterios para nuevas aplicaciones
+## Estándar de presentación de aplicaciones
 
-- El campo `name` del manifiesto `umbrel-app.yml` debe mostrar únicamente el nombre del producto o aplicación. No se añadirán prefijos de marca, tienda o desarrollador (por ejemplo, JADELAMO).
-- El campo `developer` identifica al creador o mantenedor y puede contener JADELAMO cuando corresponda.
-- Siempre que exista, se utilizará el icono original de la aplicación o marca. No se crearán iconos genéricos o personalizados que sustituyan al logotipo original.
-- Se mantendrá el identificador técnico `id` estable, aunque cambie el nombre visible de la aplicación.
+Todas las aplicaciones de UmbrelGo deben tener una ficha cuidada en la tienda:
+
+- **Nombre visible:** únicamente el nombre oficial del producto; nunca añadir prefijos como JADELAMO.
+- **Desarrollador:** indicar el creador o mantenedor real. JADELAMO solo se usará cuando corresponda.
+- **Icono:** utilizar el logotipo oficial de la aplicación, preferiblemente desde una fuente oficial y estable.
+- **Tagline:** resumen breve y claro de lo que hace la aplicación.
+- **Descripción:** explicar en español su utilidad, funciones principales y particularidades de la versión empaquetada para Umbrel.
+- **Galería:** preparar entre 2 y 4 capturas reales de la aplicación. Preferencia por imágenes PNG/JPG de 1440 × 900 o proporción similar, legibles y sin datos privados.
+- **Autenticidad:** no presentar imágenes promocionales de otra interfaz, maquetas ni imágenes generadas como capturas reales de la aplicación. Si todavía no hay capturas verificadas, usar `gallery: []` hasta obtenerlas.
+- **Capturas:** guardar los archivos en la carpeta `gallery/` de cada aplicación y declararlos en el campo `gallery` del manifiesto.
+
+## Criterios técnicos
+
+- Aplicaciones compatibles con umbrelOS 2.0.
+- Priorizar AMD64 cuando la aplicación y sus imágenes Docker lo permitan.
+- Mantener estable el identificador técnico `id`; no cambiarlo para modificar el nombre visible.
+- Documentar puertos, almacenamiento, credenciales, dependencias y particularidades.
+- Revisar los manifiestos y archivos Docker Compose antes de publicar.
+- No afirmar que una aplicación está probada en Umbrel físico si no se ha realizado esa prueba.
 
 ## Añadir la tienda a UmbrelOS
 
-En UmbrelOS, abre la sección **App Store / Community App Stores** y añade esta dirección:
+En UmbrelOS, abre **App Store / Community App Stores** y añade:
 
 ```
 https://github.com/Nerusete/umbrelgo
@@ -29,16 +44,17 @@ Cada aplicación se aloja en una carpeta en la raíz del repositorio. El nombre 
 
 Cada aplicación normalmente incluye:
 
-- `umbrel-app.yml`: nombre, descripción, versión e información de la aplicación.
+- `umbrel-app.yml`: nombre, descripción, galería e información de la aplicación.
 - `docker-compose.yml`: servicios y configuración de Docker.
-- `icon.svg` o el icono original indicado por el manifiesto.
+- Icono oficial o URL del icono.
+- `gallery/`: capturas reales de la aplicación, cuando estén disponibles.
 - `README.md`: instrucciones específicas de la aplicación.
 
 ## Organización auxiliar
 
-- `plantillas/`: documentación y modelos para nuevas aplicaciones.
-- `recursos/`: recursos compartidos de la tienda, como iconos y gráficos.
+- `plantillas/`: modelos y normas para crear nuevas aplicaciones.
+- `recursos/`: recursos compartidos de la tienda.
 
 ## Importante
 
-Las aplicaciones se añadirán y probarán individualmente. Que una aplicación aparezca en la tienda no significa que se haya verificado su instalación en un dispositivo Umbrel físico.
+Las aplicaciones se añadirán y revisarán individualmente. Que una aplicación aparezca en la tienda no significa que se haya verificado su instalación en un dispositivo Umbrel físico.

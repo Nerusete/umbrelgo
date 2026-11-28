@@ -9,6 +9,10 @@ on:
       - ".github/workflows/kolektor-image.yml"
   workflow_dispatch:
 
+concurrency:
+  group: kolektor-image
+  cancel-in-progress: true
+
 permissions:
   contents: read
   packages: write

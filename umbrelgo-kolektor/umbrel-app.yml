@@ -1,0 +1,34 @@
+manifestVersion: 1
+id: umbrelgo-kolektor
+name: Kolektor
+tagline: Catálogo personal de monedas y billetes
+icon: https://raw.githubusercontent.com/Nerusete/umbrelgo/main/umbrelgo-kolektor/icon.svg
+category: Utilities
+version: "1.0.0-es1"
+port: 8636
+description: >-
+  Kolektor es una aplicación autoalojada para catalogar colecciones de monedas
+  y billetes. Permite guardar fotografías del anverso y reverso, identificar
+  cada pieza por país, año, facial, moneda y otros datos, y añadir información
+  numismática específica como ceca, marca de ceca, peso, diámetro, composición,
+  número Pick, número de serie, firmas, marca de agua y medidas del billete.
+  Incluye referencias de catálogo, datos de compra y venta, filtros, estadísticas
+  y un mapa mundial de los países representados en la colección. Las fotografías
+  se recortan y enderezan automáticamente, conservando también el original.
+  Esta adaptación para UmbrelOS incorpora la interfaz en español y guarda la
+  base de datos y las imágenes de forma persistente. Incluye PostgreSQL y un
+  proceso independiente para el tratamiento de fotografías.
+developer: Marin Frankovic
+website: https://github.com/marinfrankovic/Kolektor
+submitter: Nerusete
+submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-kolektor
+repo: https://github.com/Nerusete/umbrelgo
+support: https://github.com/Nerusete/umbrelgo/issues
+releaseNotes: >-
+  Primera adaptación para UmbrelOS. Añade idioma español y configuración
+  persistente de base de datos, fotografías y claves de acceso.
+gallery: []
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""

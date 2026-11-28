@@ -1,18 +1,18 @@
 manifestVersion: 1
 id: umbrelgo-jadelamo-webdev
-name: JADELAMO WEBDEV
-tagline: Servidor web con PHP 8.3, MariaDB y phpMyAdmin
+name: WEBDEV
+tagline: Entorno de desarrollo web con PHP y base de datos
 icon: https://raw.githubusercontent.com/Nerusete/umbrelgo/main/umbrelgo-jadelamo-webdev/icon.svg
 category: Development
 version: "1.0.0"
 port: 8634
 description: >-
-  Entorno de desarrollo web para UmbrelOS. Incluye Apache con PHP 8.3,
-  MariaDB y phpMyAdmin. Utiliza la carpeta htdocs existente en tu Umbrel
-  para que puedas probar tus proyectos PHP desde el navegador.
-  phpMyAdmin está disponible en el puerto 41065. La contraseña de la
-  base de datos se genera automáticamente para esta instalación y se
-  muestra en las credenciales de la aplicación.
+  WEBDEV convierte tu Umbrel en un servidor para desarrollar y probar
+  sitios y aplicaciones web. Incluye Apache con PHP 8.3, MariaDB y
+  phpMyAdmin para administrar bases de datos desde el navegador.
+  Utiliza la carpeta htdocs existente en Umbrel para alojar tus proyectos.
+  La contraseña de la base de datos se genera para esta instalación y
+  se muestra en las credenciales de la aplicación.
 developer: JADELAMO
 website: https://www.php.net/
 submitter: Nerusete
@@ -20,9 +20,9 @@ submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-jadelamo-web
 repo: https://github.com/Nerusete/umbrelgo
 support: https://github.com/Nerusete/umbrelgo/issues
 releaseNotes: >-
-  Primera versión de JADELAMO WEBDEV para UmbrelOS.
-  Apache y PHP 8.3 sirven los proyectos existentes de htdocs.
-  MariaDB conserva sus datos y phpMyAdmin permite administrar las bases de datos.
+  Primera versión de WEBDEV para UmbrelOS. Ficha de tienda revisada
+  y galería preparada para incorporar capturas reales de la aplicación.
+gallery: []
 dependencies: []
 path: ""
 defaultUsername: root

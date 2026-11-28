@@ -1,0 +1,41 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: umbrelgo-ampache_web_1
+      APP_PORT: 80
+
+  init_permissions:
+    image: alpine:3.21
+    restart: "no"
+    volumes:
+      - ${APP_DATA_DIR}/data/config:/config
+      - ${APP_DATA_DIR}/data/log:/log
+      - ${APP_DATA_DIR}/data/backup:/backup
+      - ${APP_DATA_DIR}/data/media:/media
+    entrypoint: /bin/sh
+    command:
+      - -c
+      - |
+        set -eu
+        mkdir -p /config /log /backup /media
+        chown -R 33:33 /config /log /backup
+        chmod -R u+rwX,g+rX /config /log /backup
+
+  web:
+    image: ampache/ampache:8.4.0
+    restart: unless-stopped
+    environment:
+      MYSQL_USER: admin
+      MYSQL_PASS: "**Random**"
+      DISABLE_INOTIFYWAIT_CLEAN: "1"
+    volumes:
+      - ${APP_DATA_DIR}/data/backup:/var/www/backup
+      - ${APP_DATA_DIR}/data/config:/var/www/config
+      - ${APP_DATA_DIR}/data/log:/var/log/ampache
+      - ${APP_DATA_DIR}/data/media:/media:ro
+      - ${APP_DATA_DIR}/data/mysql:/var/lib/mysql
+    depends_on:
+      init_permissions:
+        condition: service_completed_successfully

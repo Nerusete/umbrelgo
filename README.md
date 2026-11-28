@@ -4,9 +4,16 @@ Tienda comunitaria de aplicaciones e instaladores personalizados para **umbrelOS
 
 ## Aplicaciones disponibles
 
-- **JADELAMO WEBDEV**: Apache, PHP 8.3, MariaDB y phpMyAdmin.
-- **JADELAMO XAMPP**: entorno local compatible con el flujo de trabajo XAMPP, con Apache, PHP 8.3, MariaDB y phpMyAdmin.
+- **WEBDEV**: Apache, PHP 8.3, MariaDB y phpMyAdmin.
+- **XAMPP**: entorno local compatible con el flujo de trabajo XAMPP, con Apache, PHP 8.3, MariaDB y phpMyAdmin.
 - **FileBrowser Quantum**: gestor web de archivos con acceso al almacenamiento de Umbrel.
+
+## Criterios para nuevas aplicaciones
+
+- El campo `name` del manifiesto `umbrel-app.yml` debe mostrar únicamente el nombre del producto o aplicación. No se añadirán prefijos de marca, tienda o desarrollador (por ejemplo, JADELAMO).
+- El campo `developer` identifica al creador o mantenedor y puede contener JADELAMO cuando corresponda.
+- Siempre que exista, se utilizará el icono original de la aplicación o marca. No se crearán iconos genéricos o personalizados que sustituyan al logotipo original.
+- Se mantendrá el identificador técnico `id` estable, aunque cambie el nombre visible de la aplicación.
 
 ## Añadir la tienda a UmbrelOS
 
@@ -24,7 +31,7 @@ Cada aplicación normalmente incluye:
 
 - `umbrel-app.yml`: nombre, descripción, versión e información de la aplicación.
 - `docker-compose.yml`: servicios y configuración de Docker.
-- `icon.svg` o el icono indicado por el manifiesto.
+- `icon.svg` o el icono original indicado por el manifiesto.
 - `README.md`: instrucciones específicas de la aplicación.
 
 ## Organización auxiliar

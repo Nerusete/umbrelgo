@@ -2,7 +2,7 @@ manifestVersion: 1
 id: umbrelgo-jadelamo-xampp
 name: XAMPP
 tagline: Servidor web local con Apache, PHP y MariaDB
-icon: https://cdn.simpleicons.org/xampp/FB7A24
+icon: https://raw.githubusercontent.com/Nerusete/umbrelgo/main/umbrelgo-jadelamo-xampp/icon.svg
 category: Development
 version: "1.0.2"
 port: 8635
@@ -20,8 +20,8 @@ submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-jadelamo-xam
 repo: https://github.com/Nerusete/umbrelgo
 support: https://github.com/Nerusete/umbrelgo/issues
 releaseNotes: >-
-  Versión 1.0.2: nombre visible XAMPP e icono original de la marca en color
-  naranja para mejorar su visibilidad en la tienda.
+  Se corrige el icono de la tienda: se sirve el SVG oficial de XAMPP desde
+  el propio repositorio de UmbrelGo para evitar problemas con CDN externos.
 gallery: []
 dependencies: []
 path: ""

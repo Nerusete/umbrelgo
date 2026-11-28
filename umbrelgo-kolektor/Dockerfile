@@ -1,5 +1,5 @@
 # Imagen adaptada: fuente oficial fijada a un commit concreto.
-FROM node:22-alpine AS frontend
+FROM --platform=$BUILDPLATFORM node:22-alpine AS frontend
 RUN apk add --no-cache git python3
 WORKDIR /src
 RUN git clone https://github.com/marinfrankovic/Kolektor.git Kolektor \

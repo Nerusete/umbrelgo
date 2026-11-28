@@ -2,7 +2,7 @@ manifestVersion: 1
 id: umbrelgo-jadelamo-xampp
 name: XAMPP
 tagline: Apache, PHP 8.3, MariaDB y phpMyAdmin
-icon: https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/xampp.svg
+icon: https://cdn.simpleicons.org/xampp
 category: Development
 version: "1.0.2"
 port: 8635

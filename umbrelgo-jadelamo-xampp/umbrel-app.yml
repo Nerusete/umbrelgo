@@ -4,12 +4,12 @@ name: JADELAMO XAMPP
 tagline: Apache, PHP 8.3, MariaDB y phpMyAdmin
 icon: https://raw.githubusercontent.com/Nerusete/umbrelgo/main/umbrelgo-jadelamo-xampp/icon.svg
 category: Development
-version: "1.0.0"
+version: "1.0.1"
 port: 8635
 description: >-
   Entorno local de desarrollo web para UmbrelOS con Apache y PHP 8.3,
   MariaDB y phpMyAdmin. Utiliza la carpeta htdocs de Umbrel para servir
-  tus proyectos PHP. phpMyAdmin se publica en el puerto 41062.
+  tus proyectos PHP. Incluye una página de bienvenida y zona horaria Europe/Madrid.
 developer: JADELAMO
 website: https://www.apachefriends.org/
 submitter: Nerusete
@@ -17,8 +17,8 @@ submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-jadelamo-xam
 repo: https://github.com/Nerusete/umbrelgo
 support: https://github.com/Nerusete/umbrelgo/issues
 releaseNotes: >-
-  Primera versión para UmbrelOS. Incluye Apache con PHP 8.3,
-  MariaDB 11.4 y phpMyAdmin. Los proyectos se sirven desde htdocs.
+  Versión 1.0.1: configura PHP en Europe/Madrid y crea una página de bienvenida
+  automáticamente si htdocs todavía no tiene index.php. No sobrescribe archivos existentes.
 dependencies: []
 path: ""
 defaultUsername: root

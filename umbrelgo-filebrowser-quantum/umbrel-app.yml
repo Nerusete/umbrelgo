@@ -1,15 +1,17 @@
 manifestVersion: 1
 id: umbrelgo-filebrowser-quantum
 name: FileBrowser Quantum
-tagline: Gestor avanzado de archivos para UmbrelOS
+tagline: Explora y administra tus archivos desde el navegador
 icon: https://raw.githubusercontent.com/Nerusete/umbrelgo/main/umbrelgo-filebrowser-quantum/icon.svg
 category: Files & Productivity
 version: "1.0.0"
 port: 8633
 description: >-
-  FileBrowser Quantum permite explorar, subir, descargar, editar, mover y
-  organizar archivos desde el navegador. Accede al almacenamiento de Umbrel
-  y a las unidades montadas, con una configuración adaptada a UmbrelOS.
+  FileBrowser Quantum es un administrador de archivos web para tu Umbrel.
+  Permite explorar carpetas, subir y descargar archivos, crear directorios,
+  editar, mover y organizar documentos desde el navegador. Accede al
+  almacenamiento de Umbrel y a las unidades externas que tengas montadas,
+  con una configuración adaptada a umbrelOS.
 developer: Graham Steffaniak
 website: https://github.com/gtsteffaniak/filebrowser
 submitter: Nerusete
@@ -17,8 +19,9 @@ submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-filebrowser-
 repo: https://github.com/Nerusete/umbrelgo
 support: https://github.com/Nerusete/umbrelgo/issues
 releaseNotes: >-
-  Primera versión de JADELAMO para UmbrelGo. Basada en FileBrowser Quantum
-  0.7.8-beta y preparada para mostrar el almacenamiento de Umbrel.
+  Ficha de tienda revisada y galería preparada para incorporar capturas
+  reales de la aplicación.
+gallery: []
 dependencies: []
 path: ""
 defaultUsername: ""

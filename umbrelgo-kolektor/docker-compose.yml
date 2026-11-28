@@ -27,7 +27,7 @@ services:
         fi
         chown -R 70:70 /data/postgres
         chown -R 10001:10001 /data/media
-        chmod 750 /data/secrets
+        chmod 755 /data/secrets
     user: "0:0"
 
   db:

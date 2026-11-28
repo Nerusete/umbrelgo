@@ -1,0 +1,32 @@
+manifestVersion: 1
+id: umbrelgo-ampache
+name: Ampache
+tagline: Tu biblioteca musical en streaming, desde cualquier lugar
+icon: https://ampache.org/img/logo/ampache-logo_x64.png
+category: Media
+version: "8.4.0"
+port: 8635
+description: >-
+  Ampache es un servidor multimedia web para organizar, administrar y
+  reproducir tu colección de música y vídeo desde un navegador o mediante
+  aplicaciones compatibles. Permite crear catálogos, explorar artistas,
+  álbumes y listas de reproducción, gestionar usuarios y transmitir audio
+  dentro y fuera de tu red. Esta adaptación para UmbrelOS utiliza la imagen
+  Docker oficial con Apache, PHP y MariaDB integrados. La configuración,
+  la base de datos, los registros, las copias de seguridad y los archivos
+  multimedia se almacenan de forma persistente. La biblioteca se monta
+  inicialmente en modo de solo lectura para proteger los archivos originales.
+developer: Ampache
+website: https://ampache.org/
+submitter: Nerusete
+submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-ampache
+repo: https://github.com/Nerusete/umbrelgo
+support: https://github.com/Nerusete/umbrelgo/issues
+releaseNotes: >-
+  Primera incorporación a UmbrelGo basada en la imagen oficial Ampache 8.4.0.
+  Incluye almacenamiento persistente y biblioteca multimedia de solo lectura.
+gallery: []
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""

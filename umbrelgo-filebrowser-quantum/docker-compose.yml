@@ -1,0 +1,42 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: umbrelgo-filebrowser-quantum_web_1
+      APP_PORT: 80
+
+  init_config:
+    image: alpine:3.21
+    restart: "no"
+    volumes:
+      - ${APP_DATA_DIR}/data/config:/config
+    entrypoint: /bin/sh
+    command:
+      - -c
+      - |
+        mkdir -p /config
+        if [ ! -f /config/config.yaml ]; then
+          cat > /config/config.yaml <<'EOF'
+        server:
+          sources:
+            - path: /storage
+              config:
+                defaultEnabled: true
+                createUserDir: false
+        auth:
+          methods:
+            noauth: true
+        EOF
+        fi
+
+  web:
+    image: ghcr.io/gtsteffaniak/filebrowser:0.7.8-beta@sha256:1a095d6861ad3c138fd77f67505bd8ab02b42e14fe9ff31a5b52aeaca3d215d5
+    restart: unless-stopped
+    volumes:
+      - ${UMBREL_ROOT}/:/storage
+      - ${APP_DATA_DIR}/data/database:/home/filebrowser/database
+      - ${APP_DATA_DIR}/data/config/config.yaml:/home/filebrowser/config.yaml
+    depends_on:
+      init_config:
+        condition: service_completed_successfully

@@ -5,7 +5,7 @@ tagline: Apache, PHP 8.3, MariaDB y phpMyAdmin
 icon: https://raw.githubusercontent.com/Nerusete/umbrelgo/main/umbrelgo-jadelamo-xampp/icon.svg
 category: Development
 version: "1.0.0"
-port: 80
+port: 8635
 description: >-
   Entorno local de desarrollo web para UmbrelOS con Apache y PHP 8.3,
   MariaDB y phpMyAdmin. Utiliza la carpeta htdocs de Umbrel para servir

@@ -1,10 +1,10 @@
 manifestVersion: 1
 id: umbrelgo-jadelamo-xampp
-name: JADELAMO XAMPP
+name: XAMPP
 tagline: Apache, PHP 8.3, MariaDB y phpMyAdmin
-icon: https://raw.githubusercontent.com/Nerusete/umbrelgo/main/umbrelgo-jadelamo-xampp/icon.svg
+icon: https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/xampp.svg
 category: Development
-version: "1.0.1"
+version: "1.0.2"
 port: 8635
 description: >-
   Entorno local de desarrollo web para UmbrelOS con Apache y PHP 8.3,
@@ -17,8 +17,8 @@ submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-jadelamo-xam
 repo: https://github.com/Nerusete/umbrelgo
 support: https://github.com/Nerusete/umbrelgo/issues
 releaseNotes: >-
-  Versión 1.0.1: configura PHP en Europe/Madrid y crea una página de bienvenida
-  automáticamente si htdocs todavía no tiene index.php. No sobrescribe archivos existentes.
+  Versión 1.0.2: el nombre visible de la aplicación pasa a ser XAMPP
+  y se utiliza el icono original de la marca.
 dependencies: []
 path: ""
 defaultUsername: root

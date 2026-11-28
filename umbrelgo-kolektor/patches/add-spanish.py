@@ -31,6 +31,7 @@ s = i18n.read_text()
 s = s.replace('export type Language = "en" | "hr";', 'export type Language = "en" | "hr" | "es";')
 s = s.replace('export const LANGUAGES: Language[] = ["en", "hr"];', 'export const LANGUAGES: Language[] = ["en", "hr", "es"];')
 s = s.replace('"settings.language.hr": "Croatian",', '"settings.language.hr": "Croatian",\n  "settings.language.es": "Spanish",')
+s = s.replace('"settings.language.hr": "Hrvatski",', '"settings.language.hr": "Hrvatski",\n  "settings.language.es": "Španjolski",')
 marker = "export type TranslationKey = keyof typeof en;"
 if marker not in s:
     raise SystemExit("No se encuentra el punto de inserción del diccionario")

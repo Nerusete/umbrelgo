@@ -1,0 +1,32 @@
+manifestVersion: 1
+id: umbrelgo-homarr
+name: Homarr
+tagline: Tu centro de control para las aplicaciones y servicios
+icon: https://raw.githubusercontent.com/Nerusete/umbrelgo/main/umbrelgo-homarr/icon.svg
+category: Utilities
+version: "2.14.0"
+port: 8634
+description: >-
+  Homarr es un panel de control web para reunir en un único lugar los accesos
+  a tus aplicaciones y servicios. Permite crear paneles personalizables,
+  organizar accesos directos mediante un sistema visual de arrastrar y soltar,
+  añadir widgets y conectar numerosos servicios autoalojados. Incluye gestión
+  de usuarios y permisos, autenticación y una amplia colección de iconos.
+  Esta adaptación para UmbrelOS guarda de forma persistente la configuración
+  y la base de datos, y genera automáticamente la clave necesaria para cifrar
+  los datos sensibles. La integración directa con Docker queda desactivada
+  inicialmente por seguridad y puede habilitarse manualmente si se necesita.
+developer: Homarr Labs
+website: https://homarr.dev/
+submitter: Nerusete
+submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-homarr
+repo: https://github.com/Nerusete/umbrelgo
+support: https://github.com/Nerusete/umbrelgo/issues
+releaseNotes: >-
+  Primera incorporación a UmbrelGo basada en Homarr 2.14.0.
+  Configuración persistente y clave de cifrado generada automáticamente.
+gallery: []
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""

@@ -1,15 +1,18 @@
 manifestVersion: 1
 id: umbrelgo-jadelamo-xampp
 name: XAMPP
-tagline: Apache, PHP 8.3, MariaDB y phpMyAdmin
+tagline: Servidor web local con Apache, PHP y MariaDB
 icon: https://cdn.simpleicons.org/xampp
 category: Development
 version: "1.0.2"
 port: 8635
 description: >-
-  Entorno local de desarrollo web para UmbrelOS con Apache y PHP 8.3,
-  MariaDB y phpMyAdmin. Utiliza la carpeta htdocs de Umbrel para servir
-  tus proyectos PHP. Incluye una página de bienvenida y zona horaria Europe/Madrid.
+  XAMPP proporciona un entorno local para desarrollar y probar páginas y
+  aplicaciones web directamente en tu Umbrel. Esta adaptación incluye
+  Apache 2.4, PHP 8.3, MariaDB y phpMyAdmin. Sirve tus proyectos desde la
+  carpeta htdocs de Umbrel y administra tus bases de datos desde el navegador.
+  Incluye una página de bienvenida con exploración de archivos y navegación
+  por subcarpetas. La zona horaria está configurada para Europe/Madrid.
 developer: JADELAMO
 website: https://www.apachefriends.org/
 submitter: Nerusete
@@ -17,8 +20,10 @@ submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-jadelamo-xam
 repo: https://github.com/Nerusete/umbrelgo
 support: https://github.com/Nerusete/umbrelgo/issues
 releaseNotes: >-
-  Versión 1.0.2: el nombre visible de la aplicación pasa a ser XAMPP
-  y se utiliza el icono original de la marca.
+  Versión 1.0.2: nombre visible XAMPP e icono original de la marca.
+  Ficha de tienda revisada y galería preparada para incorporar capturas
+  reales de la aplicación.
+gallery: []
 dependencies: []
 path: ""
 defaultUsername: root

@@ -1,0 +1,47 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: umbrelgo-opennumismat_app_1
+      APP_PORT: 8000
+
+  init_config:
+    image: alpine:3.21
+    restart: "no"
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    entrypoint: /bin/sh
+    command:
+      - -c
+      - |
+        set -eu
+        mkdir -p /data/collections /data/secrets
+        if [ ! -s /data/secrets/api_key ]; then
+          od -An -N32 -tx1 /dev/urandom | tr -d '[:space:]' > /data/secrets/api_key
+          chmod 644 /data/secrets/api_key
+        fi
+        chmod 755 /data/collections /data/secrets
+    user: "0:0"
+
+  app:
+    image: ghcr.io/opennumismat/opennumismatweb:latest
+    restart: unless-stopped
+    command:
+      - sh
+      - -c
+      - |
+        export API_KEY="$$(cat /run/secrets/api_key)"
+        exec uvicorn app:app --host 0.0.0.0 --port 8000
+    volumes:
+      - ${APP_DATA_DIR}/data/collections:/app/data:ro
+      - ${APP_DATA_DIR}/data/secrets:/run/secrets:ro
+    depends_on:
+      init_config:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/version', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s

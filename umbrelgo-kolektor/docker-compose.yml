@@ -1,0 +1,92 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: umbrelgo-kolektor_app_1
+      APP_PORT: 8000
+
+  init_config:
+    image: alpine:3.21
+    restart: "no"
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    entrypoint: /bin/sh
+    command:
+      - -c
+      - |
+        set -eu
+        mkdir -p /data/postgres /data/media /data/secrets
+        if [ ! -s /data/secrets/postgres_password ]; then
+          od -An -N32 -tx1 /dev/urandom | tr -d '[:space:]' > /data/secrets/postgres_password
+          chmod 644 /data/secrets/postgres_password
+        fi
+        if [ ! -s /data/secrets/secret_key ]; then
+          od -An -N32 -tx1 /dev/urandom | tr -d '[:space:]' > /data/secrets/secret_key
+          chmod 644 /data/secrets/secret_key
+        fi
+        chown -R 70:70 /data/postgres
+        chown -R 10001:10001 /data/media
+        chmod 750 /data/secrets
+    user: "0:0"
+
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: kolektor
+      POSTGRES_DB: kolektor
+      POSTGRES_PASSWORD_FILE: /run/secrets/postgres_password
+    volumes:
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+      - ${APP_DATA_DIR}/data/secrets:/run/secrets:ro
+    depends_on:
+      init_config:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kolektor -d kolektor"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  app:
+    image: ghcr.io/nerusete/umbrelgo-kolektor:1.0.0-es1
+    restart: unless-stopped
+    environment:
+      KOLEKTOR_MEDIA_ROOT: /data/media
+      KOLEKTOR_DEFAULT_LANGUAGE: es
+      KOLEKTOR_AUTOCROP: "true"
+      KOLEKTOR_AUTOENHANCE: "false"
+      KOLEKTOR_BEHIND_PROXY: "false"
+      KOLEKTOR_COOKIE_SECURE: "false"
+    volumes:
+      - ${APP_DATA_DIR}/data/media:/data/media
+      - ${APP_DATA_DIR}/data/secrets:/run/secrets:ro
+    depends_on:
+      init_config:
+        condition: service_completed_successfully
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=5).status==200 else 1)\""]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 40s
+
+  worker:
+    image: ghcr.io/nerusete/umbrelgo-kolektor:1.0.0-es1
+    restart: unless-stopped
+    command: ["worker"]
+    environment:
+      KOLEKTOR_MEDIA_ROOT: /data/media
+      KOLEKTOR_AUTOCROP: "true"
+      KOLEKTOR_AUTOENHANCE: "false"
+    volumes:
+      - ${APP_DATA_DIR}/data/media:/data/media
+      - ${APP_DATA_DIR}/data/secrets:/run/secrets:ro
+    depends_on:
+      init_config:
+        condition: service_completed_successfully
+      db:
+        condition: service_healthy

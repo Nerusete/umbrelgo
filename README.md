@@ -8,6 +8,7 @@ Tienda comunitaria de aplicaciones e instaladores personalizados para **umbrelOS
 - **FileBrowser Quantum**: gestor web de archivos con acceso al almacenamiento de Umbrel.
 - **Homarr**: panel de control web para organizar accesos directos, aplicaciones, servicios y widgets.
 - **Navidrome**: servidor personal de música en streaming, compatible con clientes Subsonic y OpenSubsonic.
+- **Ampache**: servidor multimedia web para catalogar y reproducir música y vídeo desde el navegador y clientes compatibles.
 
 ## Estándar de presentación de aplicaciones
 

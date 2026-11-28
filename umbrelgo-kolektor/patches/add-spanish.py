@@ -30,6 +30,7 @@ i18n = root / "frontend/src/i18n/dictionaries.ts"
 s = i18n.read_text()
 s = s.replace('export type Language = "en" | "hr";', 'export type Language = "en" | "hr" | "es";')
 s = s.replace('export const LANGUAGES: Language[] = ["en", "hr"];', 'export const LANGUAGES: Language[] = ["en", "hr", "es"];')
+s = s.replace('"settings.language.hr": "Croatian",', '"settings.language.hr": "Croatian",\\n  "settings.language.es": "Spanish",')
 marker = "export type TranslationKey = keyof typeof en;"
 if marker not in s:
     raise SystemExit("No se encuentra el punto de inserción del diccionario")
@@ -48,6 +49,11 @@ index.write_text(s)
 models = root / "backend/app/models.py"
 s = models.read_text().replace('UI_LANGUAGES = ("en", "hr")', 'UI_LANGUAGES = ("en", "hr", "es")')
 models.write_text(s)
+
+schemas = root / "backend/app/schemas.py"
+s = schemas.read_text().replace('Language = Literal["en", "hr"]', 'Language = Literal["en", "hr", "es"]')
+s = s.replace('languages: list[Language] = ["en", "hr"]', 'languages: list[Language] = ["en", "hr", "es"]')
+schemas.write_text(s)
 
 for rel in ("frontend/src/pages/Settings.tsx", "frontend/src/pages/Setup.tsx"):
     p = root / rel

@@ -1,0 +1,35 @@
+manifestVersion: 1
+id: umbrelgo-opennumismat
+name: OpenNumismat
+tagline: Consulta tu colección numismática desde el navegador
+icon: https://raw.githubusercontent.com/OpenNumismat/OpenNumismatWeb/main/frontend/public/icon-512.png
+category: Utilities
+version: "0.9.0"
+port: 8637
+description: >-
+  OpenNumismat Web permite consultar desde el navegador las colecciones
+  creadas con OpenNumismat. Muestra monedas, billetes y otros objetos
+  coleccionables, con sus datos, fotografías, filtros y resúmenes. La
+  aplicación web es compatible con móviles y tabletas y dispone de interfaz
+  en español. Esta versión para UmbrelOS ejecuta el visor oficial en un
+  contenedor Docker y lee las bases de datos SQLite de OpenNumismat desde
+  una carpeta persistente en modo de solo lectura. Para crear o modificar
+  las fichas debes utilizar OpenNumismat de escritorio y copiar después
+  el archivo de colección al servidor.
+developer: OpenNumismat
+website: https://opennumismat.github.io/
+submitter: Nerusete
+submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-opennumismat
+repo: https://github.com/Nerusete/umbrelgo
+support: https://github.com/Nerusete/umbrelgo/issues
+releaseNotes: >-
+  Primera adaptación para UmbrelOS 2.0 basada en OpenNumismat Web 0.9.0.
+  Incluye acceso protegido mediante clave API y almacenamiento persistente
+  de colecciones en modo de solo lectura.
+gallery:
+  - https://opennumismat.github.io/images/OpenNumismatWeb.png
+  - https://opennumismat.github.io/images/OpenNumismatWeb-info.png
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""

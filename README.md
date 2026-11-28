@@ -6,6 +6,7 @@ Tienda comunitaria de aplicaciones e instaladores personalizados para **umbrelOS
 
 - **XAMPP**: entorno local de desarrollo web con Apache, PHP 8.3, MariaDB y phpMyAdmin.
 - **FileBrowser Quantum**: gestor web de archivos con acceso al almacenamiento de Umbrel.
+- **Homarr**: panel de control web para organizar accesos directos, aplicaciones, servicios y widgets.
 
 ## Estándar de presentación de aplicaciones
 

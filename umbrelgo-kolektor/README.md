@@ -6,7 +6,7 @@ Kolektor es un gestor autoalojado de colecciones numismáticas. Permite cataloga
 
 - Aplicación: Kolektor, basada en el código oficial fijado al commit `9cef3481ba3607316f92718814149b59b565551c`.
 - Adaptación UmbrelGo: `1.0.0-es1`.
-- Arquitectura: AMD64 y ARM64 (imagen base multi-arquitectura; pendiente de verificar el paquete publicado).
+- Arquitectura de la primera imagen: AMD64, prioritaria para Umbrel Home.
 - Puerto interno: `8000`.
 - Puerto de acceso en UmbrelOS: `8636`, a través del proxy integrado.
 

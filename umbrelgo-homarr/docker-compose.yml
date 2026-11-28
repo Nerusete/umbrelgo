@@ -18,7 +18,7 @@ services:
         set -eu
         mkdir -p /appdata
         if [ ! -s /appdata/secret_encryption_key ]; then
-          od -An -N32 -tx1 /dev/urandom | tr -d ' \n' > /appdata/secret_encryption_key
+          od -An -N32 -tx1 /dev/urandom | tr -d '[:space:]' > /appdata/secret_encryption_key
           chmod 600 /appdata/secret_encryption_key
         fi
 

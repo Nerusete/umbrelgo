@@ -47,3 +47,8 @@ jobs:
           tags: |
             ghcr.io/nerusete/umbrelgo-kolektor:1.0.0-es1
             ghcr.io/nerusete/umbrelgo-kolektor:latest
+
+      - name: Comprobar descarga pública de la imagen
+        run: |
+          docker logout ghcr.io || true
+          docker pull ghcr.io/nerusete/umbrelgo-kolektor:1.0.0-es1

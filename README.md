@@ -6,6 +6,7 @@ Tienda comunitaria de aplicaciones e instaladores personalizados para **umbrelOS
 
 - **JADELAMO WEBDEV**: Apache, PHP 8.3, MariaDB y phpMyAdmin.
 - **JADELAMO XAMPP**: entorno local compatible con el flujo de trabajo XAMPP, con Apache, PHP 8.3, MariaDB y phpMyAdmin.
+- **FileBrowser Quantum**: gestor web de archivos con acceso al almacenamiento de Umbrel.
 
 ## Añadir la tienda a UmbrelOS
 

@@ -5,7 +5,6 @@ Tienda comunitaria de aplicaciones e instaladores personalizados para **umbrelOS
 ## Aplicaciones disponibles
 
 - **XAMPP**: entorno local de desarrollo web con Apache, PHP 8.3, MariaDB y phpMyAdmin.
-- **WEBDEV**: servidor web con Apache, PHP 8.3, MariaDB y phpMyAdmin.
 - **FileBrowser Quantum**: gestor web de archivos con acceso al almacenamiento de Umbrel.
 
 ## Estándar de presentación de aplicaciones

@@ -1,0 +1,34 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: umbrelgo-homarr_web_1
+      APP_PORT: 7575
+
+  init_config:
+    image: alpine:3.21
+    restart: "no"
+    volumes:
+      - ${APP_DATA_DIR}/data:/appdata
+    entrypoint: /bin/sh
+    command:
+      - -c
+      - |
+        set -eu
+        mkdir -p /appdata
+        if [ ! -s /appdata/secret_encryption_key ]; then
+          od -An -N32 -tx1 /dev/urandom | tr -d ' \n' > /appdata/secret_encryption_key
+          chmod 600 /appdata/secret_encryption_key
+        fi
+
+  web:
+    image: ghcr.io/homarr-labs/homarr:v2.14.0
+    restart: unless-stopped
+    environment:
+      SECRET_ENCRYPTION_KEY_FILE: /appdata/secret_encryption_key
+    volumes:
+      - ${APP_DATA_DIR}/data:/appdata
+    depends_on:
+      init_config:
+        condition: service_completed_successfully

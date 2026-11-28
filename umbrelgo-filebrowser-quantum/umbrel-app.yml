@@ -2,7 +2,7 @@ manifestVersion: 1
 id: umbrelgo-filebrowser-quantum
 name: FileBrowser Quantum
 tagline: Explora y administra tus archivos desde el navegador
-icon: https://raw.githubusercontent.com/Nerusete/umbrelgo/main/umbrelgo-filebrowser-quantum/icon.svg
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/filebrowser-quantum.svg
 category: Files & Productivity
 version: "1.0.0"
 port: 8633
@@ -19,8 +19,8 @@ submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-filebrowser-
 repo: https://github.com/Nerusete/umbrelgo
 support: https://github.com/Nerusete/umbrelgo/issues
 releaseNotes: >-
-  Ficha de tienda revisada y galería preparada para incorporar capturas
-  reales de la aplicación.
+  Ficha de tienda revisada. Se utiliza el icono original de FileBrowser Quantum;
+  la galería se completará con capturas reales de la instalación.
 gallery: []
 dependencies: []
 path: ""

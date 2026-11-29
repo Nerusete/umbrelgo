@@ -1,0 +1,16 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: umbrelgo-sun-panel_app_1
+      APP_PORT: 3002
+
+  app:
+    image: hslr/sun-panel:2.0.2
+    restart: unless-stopped
+    environment:
+      SUN_PANEL_ADMIN_USERNAME: admin@sun.cc
+      SUN_PANEL_ADMIN_PASSWORD: "12345678"
+    volumes:
+      - ${APP_DATA_DIR}/conf:/app/conf

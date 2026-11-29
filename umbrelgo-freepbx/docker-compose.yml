@@ -17,6 +17,8 @@ services:
       MYSQL_PASSWORD: "UmbrelGo-FreePBX-Asterisk-Change-This-2026"
     volumes:
       - ${APP_DATA_DIR}/mariadb:/var/lib/mysql
+    networks:
+      - umbrel_main_network
 
   freepbx:
     image: blacksunsolutions/freepbx:latest
@@ -59,6 +61,8 @@ services:
       - "5060:5060/tcp"
       - "4569:4569/udp"
       - "20001-21000:20001-21000/udp"
+    networks:
+      - umbrel_main_network
 
 volumes:
   asterisk_lib:
@@ -66,3 +70,7 @@ volumes:
   asterisk_modules:
   asterisk_logs:
   asterisk_www:
+
+networks:
+  umbrel_main_network:
+    external: true

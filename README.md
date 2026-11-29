@@ -12,6 +12,7 @@ Tienda comunitaria de aplicaciones e instaladores personalizados para **umbrelOS
 - **Ampache**: servidor multimedia web para catalogar y reproducir música y vídeo desde el navegador y clientes compatibles.
 - **Kolektor**: catálogo personal de monedas y billetes con fotografías, fichas numismáticas, estadísticas y mapa de países.
 - **OpenNumismat**: visor web para consultar desde el navegador colecciones creadas con el programa de escritorio OpenNumismat.
+- **MikoPBX**: centralita telefónica IP basada en Asterisk para gestionar extensiones, llamadas, colas y menús de voz.
 
 ## Estándar de presentación de aplicaciones
 

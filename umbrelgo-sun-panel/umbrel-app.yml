@@ -1,0 +1,32 @@
+manifestVersion: 1
+id: umbrelgo-sun-panel
+name: Sun-Panel
+tagline: Tu página de inicio para servidores, NAS y aplicaciones
+icon: https://raw.githubusercontent.com/Nerusete/umbrelgo/main/umbrelgo-sun-panel/icon.svg
+category: Utilities
+version: "2.0.2"
+port: 8638
+description: >-
+  Sun-Panel es un panel de navegación personalizable que reúne en una sola
+  página los accesos a tus aplicaciones, servicios, servidores y dispositivos
+  NAS. Permite organizar accesos directos en grupos, personalizar el aspecto,
+  utilizar buscadores, consultar información del sistema y añadir widgets y
+  microaplicaciones. La versión 2 incorpora una interfaz renovada, soporte
+  multidioma (incluido español), importación y exportación de configuraciones
+  y un sistema ampliado de microaplicaciones. Esta adaptación para UmbrelOS
+  guarda la configuración de forma persistente y utiliza el proxy integrado
+  de Umbrel. La conexión al socket de Docker no se activa por defecto.
+developer: Sun-Panel
+website: https://doc.sun-panel.top/
+submitter: Nerusete
+submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-sun-panel
+repo: https://github.com/hslr-s/sun-panel
+support: https://github.com/Nerusete/umbrelgo/issues
+releaseNotes: >-
+  Actualizado a Sun-Panel 2.0.2, versión estable publicada el 26 de noviembre
+  de 2026. Imagen oficial hslr/sun-panel:2.0.2, compatible con AMD64 y ARM.
+gallery: []
+dependencies: []
+path: ""
+defaultUsername: admin@sun.cc
+defaultPassword: "12345678"

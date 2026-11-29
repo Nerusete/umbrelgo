@@ -27,7 +27,10 @@ releaseNotes: >-
   Primera incorporación a UmbrelGo basada en la versión oficial MikoPBX 2026.9.5.
   Configuración y almacenamiento persistentes. Puertos SIP y RTP publicados
   para permitir la conexión de teléfonos y clientes SIP.
-gallery: []
+gallery:
+  - https://www.mikopbx.com/local/templates/MikoPBX_new_img/interface/features_bottom_inc_employee_list_2026_1_223.png
+  - https://www.mikopbx.com/local/templates/MikoPBX_new_img/interface/features_bottom_inc_employee_card_2026_1_223.png
+  - https://www.mikopbx.com/local/templates/MikoPBX_new_img/interface/features_bottom_inc_call_queues_2026_1_223.png
 dependencies: []
 path: ""
 defaultUsername: admin

@@ -1,0 +1,34 @@
+manifestVersion: 1
+id: umbrelgo-mikopbx
+name: MikoPBX
+tagline: Centralita telefónica IP basada en Asterisk
+icon: https://www.mikopbx.com/favicon.ico
+category: Communication
+version: "2026.9.5"
+port: 8639
+description: >-
+  MikoPBX es una centralita telefónica IP (PBX) basada en Asterisk que permite
+  gestionar las comunicaciones de voz desde una interfaz web. Permite crear
+  extensiones para teléfonos IP y aplicaciones SIP, conectar proveedores de
+  telefonía, configurar llamadas entrantes y salientes, desvíos, grupos,
+  colas de llamadas, menús de voz interactivos, buzones y grabaciones.
+  Esta adaptación para UmbrelOS utiliza la imagen oficial de MikoPBX y conserva
+  la configuración y los datos de telefonía en volúmenes persistentes.
+  Además del acceso web, requiere publicar los puertos SIP y RTP para que
+  funcionen las llamadas. La configuración de NAT y del router depende del
+  proveedor telefónico y de la red donde se utilice.
+developer: MIKO
+website: https://www.mikopbx.com/
+submitter: Nerusete
+submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-mikopbx
+repo: https://github.com/Nerusete/umbrelgo
+support: https://github.com/Nerusete/umbrelgo/issues
+releaseNotes: >-
+  Primera incorporación a UmbrelGo basada en la versión oficial MikoPBX 2026.9.5.
+  Configuración y almacenamiento persistentes. Puertos SIP y RTP publicados
+  para permitir la conexión de teléfonos y clientes SIP.
+gallery: []
+dependencies: []
+path: ""
+defaultUsername: admin
+defaultPassword: admin

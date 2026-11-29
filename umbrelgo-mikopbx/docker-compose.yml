@@ -1,0 +1,37 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: umbrelgo-mikopbx_mikopbx_1
+      APP_PORT: 80
+
+  mikopbx:
+    image: ghcr.io/mikopbx/mikopbx:2026.9.5
+    restart: unless-stopped
+    entrypoint: /sbin/docker-entrypoint
+    hostname: mikopbx-umbrelgo
+    tty: true
+    cap_add:
+      - NET_ADMIN
+    environment:
+      PBX_NAME: MikoPBX-UmbrelGo
+      WEB_PORT: 80
+      WEB_HTTPS_PORT: 443
+      SIP_PORT: 5060
+      EXTERNAL_SIP_PORT: 5062
+      TLS_PORT: 5061
+      RTP_PORT_FROM: 10000
+      RTP_PORT_TO: 10800
+      ENABLE_USE_NAT: "1"
+      PBX_FIREWALL_ENABLED: "0"
+      PBX_FAIL2BAN_ENABLED: "0"
+    volumes:
+      - ${APP_DATA_DIR}/cf:/cf
+      - ${APP_DATA_DIR}/storage:/storage
+    ports:
+      - "5062:5060/udp"
+      - "5062:5060/tcp"
+      - "5063:5061/tcp"
+      - "5063:5061/udp"
+      - "10000-10800:10000-10800/udp"

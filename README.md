@@ -7,6 +7,7 @@ Tienda comunitaria de aplicaciones e instaladores personalizados para **umbrelOS
 - **XAMPP**: entorno local de desarrollo web con Apache, PHP 8.3, MariaDB y phpMyAdmin.
 - **FileBrowser Quantum**: gestor web de archivos con acceso al almacenamiento de Umbrel.
 - **Homarr**: panel de control web para organizar accesos directos, aplicaciones, servicios y widgets.
+- **Sun-Panel**: página de inicio personalizable para reunir accesos directos, aplicaciones, servidores y servicios.
 - **Navidrome**: servidor personal de música en streaming, compatible con clientes Subsonic y OpenSubsonic.
 - **Ampache**: servidor multimedia web para catalogar y reproducir música y vídeo desde el navegador y clientes compatibles.
 - **Kolektor**: catálogo personal de monedas y billetes con fotografías, fichas numismáticas, estadísticas y mapa de países.
@@ -22,7 +23,7 @@ Todas las aplicaciones de UmbrelGo deben tener una ficha cuidada en la tienda:
 - **Tagline:** resumen breve y claro de lo que hace la aplicación.
 - **Descripción:** explicar en español su utilidad, funciones principales y particularidades de la versión empaquetada para Umbrel.
 - **Galería:** preparar entre 2 y 4 capturas reales de la aplicación. Preferencia por imágenes PNG/JPG de 1440 × 900 o proporción similar, legibles y sin datos privados.
-- **Autenticidad:** no presentar imágenes promocionales de otra interfaz, maquetas ni imágenes generadas como capturas reales de la aplicación. Si todavía no hay capturas verificadas, usar `gallery: []` hasta obtenerlas.
+- **Autenticidad:** no presentar imágenes promocionales de otra interfaz, maquetas ni imágenes generadas como capturas reales. Si todavía no hay capturas verificadas, usar `gallery: []` hasta obtenerlas.
 - **Capturas:** guardar los archivos en la carpeta `gallery/` de cada aplicación y declararlos en el campo `gallery` del manifiesto.
 
 ## Criterios técnicos

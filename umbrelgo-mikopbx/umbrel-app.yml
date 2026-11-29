@@ -2,7 +2,7 @@ manifestVersion: 1
 id: umbrelgo-mikopbx
 name: MikoPBX
 tagline: Centralita telefónica IP basada en Asterisk
-icon: https://www.mikopbx.com/favicon.ico
+icon: https://avatars.githubusercontent.com/u/58547382?s=60&v=4
 category: Communication
 version: "2026.9.5"
 port: 8639

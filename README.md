@@ -13,6 +13,7 @@ Tienda comunitaria de aplicaciones e instaladores personalizados para **umbrelOS
 - **Kolektor**: catálogo personal de monedas y billetes con fotografías, fichas numismáticas, estadísticas y mapa de países.
 - **OpenNumismat**: visor web para consultar desde el navegador colecciones creadas con el programa de escritorio OpenNumismat.
 - **MikoPBX**: centralita telefónica IP basada en Asterisk para gestionar extensiones, llamadas, colas y menús de voz.
+- **FreePBX**: plataforma de centralita IP basada en Asterisk, empaquetada con una imagen Docker comunitaria y MariaDB.
 
 ## Estándar de presentación de aplicaciones
 

@@ -1,0 +1,58 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: umbrelgo-freepbx_freepbx_1
+      APP_PORT: 80
+
+  db:
+    image: mariadb:10.11
+    restart: unless-stopped
+    environment:
+      TZ: Europe/Madrid
+      MYSQL_ROOT_PASSWORD: "UmbrelGo-FreePBX-DB-Root-Change-This-2026"
+    volumes:
+      - ${APP_DATA_DIR}/mariadb:/var/lib/mysql
+
+  freepbx:
+    image: blacksunsolutions/freepbx:latest
+    restart: unless-stopped
+    depends_on:
+      - db
+    environment:
+      TZ: Europe/Madrid
+      DB_USER: asterisk
+      DB_PASS: "UmbrelGo-FreePBX-Asterisk-Change-This-2026"
+      DBENGINE: mysql
+      DBNAME: asterisk
+      DBHOST: db
+      DBPORT: "3306"
+      CDRDBNAME: asteriskcdrdb
+      DBUSER: asterisk
+      DBPASS: "UmbrelGo-FreePBX-Asterisk-Change-This-2026"
+      USER: asterisk
+      GROUP: asterisk
+      WEBROOT: /var/www/html
+      ASTETCDIR: /etc/asterisk
+      ASTMODDIR: /usr/lib64/asterisk/modules
+      ASTVARLIBDIR: /var/lib/asterisk
+      ASTAGIDIR: /var/lib/asterisk/agi-bin
+      ASTSPOOLDIR: /var/spool/asterisk
+      ASTRUNDIR: /var/run/asterisk
+      AMPBIN: /var/lib/asterisk/bin
+      AMPSBIN: /usr/sbin
+      AMPCGIBIN: /var/www/cgi-bin
+      AMPPLAYBACK: /var/lib/asterisk/playback
+    volumes:
+      - ${APP_DATA_DIR}/asterisk-lib:/var/lib/asterisk
+      - ${APP_DATA_DIR}/asterisk-etc:/etc/asterisk
+      - ${APP_DATA_DIR}/asterisk-modules:/usr/lib64/asterisk
+      - ${APP_DATA_DIR}/asterisk-logs:/var/log/asterisk
+      - ${APP_DATA_DIR}/www:/var/www/html
+      - ${APP_DATA_DIR}/recordings:/var/spool/asterisk/monitor
+    ports:
+      - "5060:5060/udp"
+      - "5060:5060/tcp"
+      - "4569:4569/udp"
+      - "20001-21000:20001-21000/udp"

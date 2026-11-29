@@ -32,17 +32,9 @@ Las contraseñas de la base de datos incluidas inicialmente en el Compose son va
 
 ## Almacenamiento persistente
 
-Los datos se guardan bajo `${APP_DATA_DIR}`:
+La base de datos se guarda en `${APP_DATA_DIR}/mariadb` y las grabaciones en `${APP_DATA_DIR}/recordings`. Los directorios de sistema de Asterisk y FreePBX (`/var/lib/asterisk`, `/etc/asterisk`, `/usr/lib64/asterisk`, `/var/log/asterisk` y `/var/www/html`) utilizan volúmenes Docker persistentes declarados en Compose.
 
-- `mariadb`: base de datos.
-- `asterisk-lib`: datos de Asterisk y FreePBX.
-- `asterisk-etc`: configuración de Asterisk.
-- `asterisk-modules`: módulos.
-- `asterisk-logs`: registros.
-- `www`: interfaz y módulos web.
-- `recordings`: grabaciones.
-
-No elimines estos directorios al actualizar o reinstalar.
+No elimines estos datos ni los volúmenes al actualizar o reinstalar.
 
 ## Red y configuración de telefonía
 

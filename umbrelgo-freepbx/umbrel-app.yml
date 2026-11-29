@@ -1,0 +1,32 @@
+manifestVersion: 1
+id: umbrelgo-freepbx
+name: FreePBX
+tagline: Centralita telefónica IP para gestionar llamadas y extensiones
+icon: https://www.freepbx.org/favicon.ico
+category: Communication
+version: "17"
+port: 8640
+description: >-
+  FreePBX es una plataforma de centralita telefónica IP basada en Asterisk.
+  Permite administrar extensiones SIP, troncales de operadores, llamadas
+  entrantes y salientes, buzones de voz, grabaciones, colas y menús
+  interactivos desde una interfaz web. Esta adaptación para UmbrelGo utiliza
+  una imagen Docker comunitaria de FreePBX 17 y MariaDB, con almacenamiento
+  persistente para la configuración, los módulos, las grabaciones y la base
+  de datos. No es una imagen oficial de Sangoma y requiere configurar los
+  puertos SIP y RTP, así como NAT y el router, antes de realizar llamadas.
+developer: FreePBX community image (blacksunsolutions)
+website: https://www.freepbx.org/
+submitter: Nerusete
+submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-freepbx
+repo: https://github.com/Nerusete/umbrelgo
+support: https://github.com/Nerusete/umbrelgo/issues
+releaseNotes: >-
+  Primera incorporación a UmbrelGo: FreePBX 17 mediante imagen Docker
+  comunitaria, con MariaDB y volúmenes persistentes. Configuración de puertos
+  SIP, IAX y RTP documentada para convivir con MikoPBX.
+gallery: []
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""

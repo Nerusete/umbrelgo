@@ -1,0 +1,55 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: appwrite-traefik
+      APP_PORT: 80
+
+  init_config:
+    image: alpine:3.21
+    restart: "no"
+    volumes:
+      - ${APP_DATA_DIR}/data/appwrite:/appwrite
+    entrypoint: /bin/sh
+    command:
+      - -c
+      - |
+        set -eu
+        mkdir -p /appwrite
+        if [ ! -f /appwrite/docker-compose.override.yml ]; then
+          cat > /appwrite/docker-compose.override.yml <<'EOF'
+        services:
+          traefik:
+            networks:
+              - gateway
+              - appwrite
+              - umbrel_main_network
+        networks:
+          umbrel_main_network:
+            external: true
+            name: umbrel_main_network
+        EOF
+        fi
+
+  installer:
+    image: appwrite/appwrite:2.7.2
+    container_name: umbrelgo-appwrite-installer
+    restart: "no"
+    entrypoint: /bin/sh
+    command:
+      - -c
+      - |
+        if [ -f /usr/src/code/appwrite/docker-compose.yml ]; then
+          echo "Appwrite ya está instalado; no se vuelve a ejecutar el asistente."
+          exit 0
+        fi
+        exec install
+    ports:
+      - "192.168.1.162:20080:20080"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ${APP_DATA_DIR}/data/appwrite:/usr/src/code/appwrite:rw
+    depends_on:
+      init_config:
+        condition: service_completed_successfully

@@ -5,7 +5,7 @@ Servidor personal de música para organizar y reproducir una colección musical 
 ## Versión incluida
 
 - Navidrome: `0.65.0`
-- Imagen Docker: `deluan/navidrome:0.64.2`
+- Imagen Docker: `deluan/navidrome:0.65.0`
 - Arquitectura: AMD64 (imagen oficial multi-arquitectura)
 - Puerto interno: `4533`
 - Puerto de acceso de UmbrelGo: `8635`, gestionado por el proxy de UmbrelOS.
@@ -57,7 +57,7 @@ Si ya tienes otra instancia de Navidrome, ambas pueden leer la misma biblioteca 
 
 ## Actualización
 
-La imagen está fijada a la versión `0.64.2`. Antes de actualizar a una versión posterior, consulta las notas oficiales de Navidrome y realiza una copia de seguridad de `${APP_DATA_DIR}/data`.
+La imagen está fijada a la versión `0.65.0`. Antes de actualizar a una versión posterior, consulta las notas oficiales de Navidrome y realiza una copia de seguridad de `${APP_DATA_DIR}/data`.
 
 ## Capturas
 

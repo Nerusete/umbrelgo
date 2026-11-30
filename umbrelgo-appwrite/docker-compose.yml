@@ -40,11 +40,16 @@ services:
     command:
       - -c
       - |
-        if [ -f /usr/src/code/appwrite/docker-compose.yml ]; then
+        if [ -f /usr/src/code/appwrite/.umbrelgo-install-complete ]; then
           echo "Appwrite ya está instalado; no se vuelve a ejecutar el asistente."
           exit 0
         fi
-        exec install
+        install
+        status=$?
+        if [ "$status" -eq 0 ]; then
+          touch /usr/src/code/appwrite/.umbrelgo-install-complete
+        fi
+        exit "$status"
     ports:
       - "192.168.1.162:20080:20080"
     volumes:

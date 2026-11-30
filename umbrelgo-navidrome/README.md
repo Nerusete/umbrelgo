@@ -4,7 +4,7 @@ Servidor personal de música para organizar y reproducir una colección musical 
 
 ## Versión incluida
 
-- Navidrome: `0.64.2`
+- Navidrome: `0.65.0`
 - Imagen Docker: `deluan/navidrome:0.64.2`
 - Arquitectura: AMD64 (imagen oficial multi-arquitectura)
 - Puerto interno: `4533`

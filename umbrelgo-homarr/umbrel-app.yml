@@ -4,7 +4,7 @@ name: Homarr
 tagline: Tu centro de control para las aplicaciones y servicios
 icon: https://raw.githubusercontent.com/Nerusete/umbrelgo/main/umbrelgo-homarr/icon.svg
 category: Utilities
-version: "2.14.0"
+version: "2.15.0"
 port: 8634
 description: >-
   Homarr es un panel de control web para reunir en un único lugar los accesos
@@ -23,7 +23,7 @@ submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-homarr
 repo: https://github.com/Nerusete/umbrelgo
 support: https://github.com/Nerusete/umbrelgo/issues
 releaseNotes: >-
-  Primera incorporación a UmbrelGo basada en Homarr 2.14.0.
+  Actualizado a Homarr 2.15.0. Incluye mejoras de widgets, integraciones y edición de paneles.
   Configuración persistente y clave de cifrado generada automáticamente.
 gallery: []
 dependencies: []

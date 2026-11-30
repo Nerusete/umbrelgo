@@ -23,7 +23,7 @@ services:
         fi
 
   web:
-    image: ghcr.io/homarr-labs/homarr:v2.14.0
+    image: ghcr.io/homarr-labs/homarr:v2.15.0
     restart: unless-stopped
     environment:
       SECRET_ENCRYPTION_KEY_FILE: /appdata/secret_encryption_key

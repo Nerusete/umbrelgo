@@ -4,7 +4,7 @@ name: Navidrome
 tagline: Tu servidor personal de música en streaming
 icon: https://raw.githubusercontent.com/Nerusete/umbrelgo/main/umbrelgo-navidrome/icon.svg
 category: Media
-version: "0.64.2"
+version: "0.65.0"
 port: 8635
 description: >-
   Navidrome es un servidor personal de música que permite organizar y escuchar
@@ -22,7 +22,7 @@ submission: https://github.com/Nerusete/umbrelgo/tree/main/umbrelgo-navidrome
 repo: https://github.com/Nerusete/umbrelgo
 support: https://github.com/Nerusete/umbrelgo/issues
 releaseNotes: >-
-  Primera incorporación a UmbrelGo basada en Navidrome 0.64.2.
+  Actualizado a Navidrome 0.65.0, que incorpora correcciones de seguridad y nuevas funciones de OpenSubsonic.
   Biblioteca musical externa montada en modo de solo lectura.
 gallery: []
 dependencies: []

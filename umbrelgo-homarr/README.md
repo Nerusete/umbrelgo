@@ -4,7 +4,7 @@ Panel de control web para organizar accesos directos, aplicaciones, servicios y 
 
 ## Versión incluida
 
-- Homarr: `2.14.0`
+- Homarr: `2.15.0`
 - Imagen: `ghcr.io/homarr-labs/homarr:v2.14.0`
 - Arquitectura prioritaria: AMD64
 - Puerto interno: `7575`

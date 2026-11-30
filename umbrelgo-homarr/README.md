@@ -5,7 +5,7 @@ Panel de control web para organizar accesos directos, aplicaciones, servicios y 
 ## Versión incluida
 
 - Homarr: `2.15.0`
-- Imagen: `ghcr.io/homarr-labs/homarr:v2.14.0`
+- Imagen: `ghcr.io/homarr-labs/homarr:v2.15.0`
 - Arquitectura prioritaria: AMD64
 - Puerto interno: `7575`
 - Puerto de acceso en UmbrelGo: `8634`, gestionado por el proxy de UmbrelOS.
@@ -44,7 +44,7 @@ Después habrá que recrear el contenedor. No se recomienda habilitarlo si solo 
 
 ## Actualización
 
-La imagen está fijada a la versión `v2.14.0` para evitar cambios inesperados de versión. Antes de actualizar Homarr a otra versión principal, realiza una copia de seguridad completa de `${APP_DATA_DIR}/data`, incluida la clave de cifrado. Consulta las notas oficiales de Homarr para conocer posibles cambios de base de datos.
+La imagen está fijada a la versión `v2.15.0` para evitar cambios inesperados de versión. Antes de actualizar Homarr a otra versión principal, realiza una copia de seguridad completa de `${APP_DATA_DIR}/data`, incluida la clave de cifrado. Consulta las notas oficiales de Homarr para conocer posibles cambios de base de datos.
 
 ## Capturas
 

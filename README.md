@@ -14,6 +14,7 @@ Tienda comunitaria de aplicaciones e instaladores personalizados para **umbrelOS
 - **OpenNumismat**: visor web para consultar desde el navegador colecciones creadas con el programa de escritorio OpenNumismat.
 - **MikoPBX**: centralita telefónica IP basada en Asterisk para gestionar extensiones, llamadas, colas y menús de voz.
 - **FreePBX**: plataforma de centralita IP basada en Asterisk, empaquetada con una imagen Docker comunitaria y MariaDB.
+- **Appwrite**: plataforma backend autoalojada con autenticación, bases de datos, almacenamiento, funciones, mensajería y tiempo real. Requiere completar el asistente oficial tras instalarla.
 
 ## Estándar de presentación de aplicaciones
 
